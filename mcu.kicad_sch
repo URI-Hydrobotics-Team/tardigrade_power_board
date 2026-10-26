@@ -1635,6 +1635,16 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 99.06) (xy 146.05 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c92eaf38-a565-4b45-bc2a-f8f1e3b8c53a")
+	)
+	(wire
+		(pts
 			(xy 142.24 96.52) (xy 146.05 96.52)
 		)
 		(stroke
@@ -1846,7 +1856,7 @@
 		)
 		(uuid "07d563d9-69ff-4f57-ad00-33fb191b4073")
 	)
-	(hierarchical_label "EN2"
+	(hierarchical_label "EN1"
 		(shape input)
 		(at 146.05 88.9 0)
 		(effects
@@ -1857,7 +1867,7 @@
 		)
 		(uuid "110f21c9-9302-4a32-ba13-b025e4f75016")
 	)
-	(hierarchical_label "EN5"
+	(hierarchical_label "EN4"
 		(shape input)
 		(at 146.05 96.52 0)
 		(effects
@@ -1868,7 +1878,7 @@
 		)
 		(uuid "36a4fce8-598e-446c-b800-93d0135ebc37")
 	)
-	(hierarchical_label "EN3"
+	(hierarchical_label "EN2"
 		(shape input)
 		(at 146.05 91.44 0)
 		(effects
@@ -1890,7 +1900,18 @@
 		)
 		(uuid "5079fee6-d6a6-4406-99b1-84bc0d354093")
 	)
-	(hierarchical_label "EN1"
+	(hierarchical_label "EN5"
+		(shape input)
+		(at 146.05 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7ac126ed-48c6-401b-afb3-2bb082605010")
+	)
+	(hierarchical_label "EN0"
 		(shape input)
 		(at 146.05 86.36 0)
 		(effects
@@ -1901,7 +1922,7 @@
 		)
 		(uuid "7db99fda-61ad-4379-9cf7-921bccc48c93")
 	)
-	(hierarchical_label "EN4"
+	(hierarchical_label "EN3"
 		(shape input)
 		(at 146.05 93.98 0)
 		(effects
