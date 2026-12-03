@@ -2979,7 +2979,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Crystal:Crystal_HC49-U_Vertical"
 			(at 87.63 104.14 0)
 			(effects
 				(font

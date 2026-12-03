@@ -8,6 +8,7 @@ A small and simple PCB that offers regulated 5v output for pi, ~9v for jetson, a
 - switchable battery rail outputs (MiniFit JR)
 - power statistics (would be nice to have the ability to measure voltage maybe)
 - onboard MCU with serial interface
+- RS485 interface with passthrough
 
 
 
