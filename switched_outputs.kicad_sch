@@ -732,12 +732,6 @@
 		(color 0 0 0 0)
 		(uuid "97fbc42c-ee06-4809-bae1-53dd05e25329")
 	)
-	(junction
-		(at 199.39 82.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ad17606a-bf68-48e7-952a-001189648829")
-	)
 	(wire
 		(pts
 			(xy 88.9 87.63) (xy 88.9 92.71)
@@ -760,16 +754,6 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 87.63) (xy 214.63 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23fa8739-5efe-4b5a-8633-5733b12c8ef9")
-	)
-	(wire
-		(pts
 			(xy 88.9 59.69) (xy 88.9 62.23)
 		)
 		(stroke
@@ -777,16 +761,6 @@
 			(type default)
 		)
 		(uuid "2465c9e7-1cb7-44f9-aeb2-5589377c037c")
-	)
-	(wire
-		(pts
-			(xy 214.63 74.93) (xy 214.63 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2577006f-cae9-4016-8fae-e53bdd3d782a")
 	)
 	(wire
 		(pts
@@ -800,26 +774,6 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 82.55) (xy 199.39 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e7ed907-e979-4a7a-87c1-d3e81acea87b")
-	)
-	(wire
-		(pts
-			(xy 214.63 59.69) (xy 214.63 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f1974c0-9fa1-47fa-93ca-b86c2e6839a6")
-	)
-	(wire
-		(pts
 			(xy 88.9 74.93) (xy 88.9 77.47)
 		)
 		(stroke
@@ -827,16 +781,6 @@
 			(type default)
 		)
 		(uuid "629991ad-6609-4b4a-b9b3-c3a93561ec1b")
-	)
-	(wire
-		(pts
-			(xy 181.61 82.55) (xy 189.23 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66ea402b-b217-497b-881f-093cc1324422")
 	)
 	(wire
 		(pts
@@ -867,16 +811,6 @@
 			(type default)
 		)
 		(uuid "7a4c995e-c972-45d2-930b-4aa7d2840a6a")
-	)
-	(wire
-		(pts
-			(xy 199.39 90.17) (xy 199.39 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a4a7373-a12e-4e60-9ce8-52a485a2fe37")
 	)
 	(wire
 		(pts
@@ -938,16 +872,6 @@
 		)
 		(uuid "f4e27d5a-daf8-4ec5-bd02-3221cdd7fc83")
 	)
-	(wire
-		(pts
-			(xy 199.39 82.55) (xy 207.01 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5c0025e-7c8f-4260-982c-a17f9fc479fe")
-	)
 	(global_label "VBAT"
 		(shape input)
 		(at 88.9 59.69 90)
@@ -992,28 +916,6 @@
 			)
 		)
 	)
-	(global_label "VBAT"
-		(shape input)
-		(at 214.63 59.69 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ed6d344a-ed0e-4fdf-b0f9-44be1fc525db")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 214.63 52.29 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(hierarchical_label "OUT1_EN"
 		(shape input)
 		(at 58.42 82.55 180)
@@ -1024,17 +926,6 @@
 			(justify right)
 		)
 		(uuid "4e66cfc1-c839-439a-998b-7f7ac40dcce5")
-	)
-	(hierarchical_label "OUT3_EN"
-		(shape input)
-		(at 181.61 82.55 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "72c69afc-ed46-4529-963c-35cca7d1848e")
 	)
 	(hierarchical_label "OUT2_EN"
 		(shape input)
@@ -1109,140 +1000,6 @@
 			(project "tardigrade_power_board"
 				(path "/274230e8-71d1-480c-bd8b-13069872cd55/ce6f896d-4b25-4c1d-92ab-02c58e1186eb"
 					(reference "#PWR030")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 199.39 92.71 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0b59be50-34a3-4314-8abc-836e010e2cdc")
-		(property "Reference" "#PWR031"
-			(at 199.39 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 199.3899 96.52 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 199.39 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 199.39 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 199.39 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "db3c854b-a5e2-450e-82a7-4173b8bc57b1")
-		)
-		(instances
-			(project "tardigrade_power_board"
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55/ce6f896d-4b25-4c1d-92ab-02c58e1186eb"
-					(reference "#PWR031")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 214.63 92.71 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0c574ef7-afd7-4840-b3f7-3e07ac282c6c")
-		(property "Reference" "#PWR032"
-			(at 214.63 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 214.6299 96.52 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 214.63 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 214.63 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 214.63 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c505586b-cc54-4a49-9f65-8da6ae01c35a")
-		)
-		(instances
-			(project "tardigrade_power_board"
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55/ce6f896d-4b25-4c1d-92ab-02c58e1186eb"
-					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -1338,103 +1095,6 @@
 			(project "tardigrade_power_board"
 				(path "/274230e8-71d1-480c-bd8b-13069872cd55/ce6f896d-4b25-4c1d-92ab-02c58e1186eb"
 					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_US")
-		(at 199.39 86.36 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "15953873-09d3-4613-97f8-7a82cb2479c4")
-		(property "Reference" "R10"
-			(at 201.93 85.0899 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 201.93 87.6299 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 200.406 86.614 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 199.39 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 199.39 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 199.39 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 199.39 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 199.39 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e80ea86c-2e85-4b9e-a3c0-0ec54ce010fc")
-		)
-		(pin "2"
-			(uuid "e82ed5f4-96e5-4821-92ae-b846562ffdf0")
-		)
-		(instances
-			(project "tardigrade_power_board"
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55/ce6f896d-4b25-4c1d-92ab-02c58e1186eb"
-					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -1634,109 +1294,6 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:AO3400A")
-		(at 212.09 82.55 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3b205d5b-a655-4323-9d38-617415fba169")
-		(property "Reference" "Q2"
-			(at 218.44 81.2799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "AO3400A"
-			(at 218.44 83.8199 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 217.17 84.455 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
-			(at 217.17 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
-			(at 212.09 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 212.09 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 212.09 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 212.09 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "4090ba1d-b812-4eb1-be4e-5e12fcf9d67e")
-		)
-		(pin "3"
-			(uuid "c7236910-ba3f-4c77-8690-6c1d407a3f04")
-		)
-		(pin "1"
-			(uuid "36c37742-58cc-4ec4-a1bc-1b53c90380dd")
-		)
-		(instances
-			(project "tardigrade_power_board"
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55/ce6f896d-4b25-4c1d-92ab-02c58e1186eb"
-					(reference "Q2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:AO3400A")
 		(at 143.51 80.01 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -1833,196 +1390,6 @@
 			(project "tardigrade_power_board"
 				(path "/274230e8-71d1-480c-bd8b-13069872cd55/ce6f896d-4b25-4c1d-92ab-02c58e1186eb"
 					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_02x01")
-		(at 214.63 69.85 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "64a32831-1726-46cd-b8b0-e0658e14665d")
-		(property "Reference" "J9"
-			(at 208.28 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_02x01"
-			(at 210.82 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_Molex:Molex_Mini-Fit_Jr_5569-02A2_2x01_P4.20mm_Horizontal"
-			(at 214.63 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 214.63 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, double row, 02x01, this symbol is compatible with counter-clockwise, top-bottom and odd-even numbering schemes., script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 214.63 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 214.63 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 214.63 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 214.63 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "db80bf22-319d-4fa5-90f3-cc14c2c4bb73")
-		)
-		(pin "2"
-			(uuid "528f3979-5999-4a10-88b1-1699f88fcde6")
-		)
-		(instances
-			(project "tardigrade_power_board"
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55/ce6f896d-4b25-4c1d-92ab-02c58e1186eb"
-					(reference "J9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_US")
-		(at 193.04 82.55 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7cdf1afb-cdbe-458e-9835-4a734eac0a62")
-		(property "Reference" "R9"
-			(at 193.04 76.2 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10"
-			(at 193.04 78.74 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 193.294 81.534 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 193.04 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 193.04 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 193.04 82.55 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 193.04 82.55 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 193.04 82.55 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "032b5477-a9b2-45c8-a45e-52cb2d4cdece")
-		)
-		(pin "2"
-			(uuid "3ce61ffe-a674-468e-8114-e5782a932d60")
-		)
-		(instances
-			(project "tardigrade_power_board"
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55/ce6f896d-4b25-4c1d-92ab-02c58e1186eb"
-					(reference "R9")
 					(unit 1)
 				)
 			)

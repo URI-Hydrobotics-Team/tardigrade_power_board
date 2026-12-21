@@ -771,41 +771,15 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "don't populate pull down resistor for now\n"
+	(text "optionally switched, always on for normal operation\n"
 		(exclude_from_sim no)
-		(at 63.754 113.03 0)
+		(at 63.246 153.162 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "247a5b3d-9fe4-4b30-b6e9-30e451350812")
-	)
-	(text "don't populate pull down resistor for now\n"
-		(exclude_from_sim no)
-		(at 59.944 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "6612e7a7-f120-44ad-8fb8-1720e5bdc5a9")
-	)
-	(text "don't populate pull down resistor for now\n"
-		(exclude_from_sim no)
-		(at 63.754 148.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "f6351ad7-93f6-4e78-84c8-629f3758afb3")
-	)
-	(junction
-		(at 111.76 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0001257d-c592-4b7c-ad33-5cd3086be84f")
+		(uuid "f0415c70-202e-4e7a-af7c-e819fbddf99e")
 	)
 	(junction
 		(at 107.95 44.45)
@@ -814,25 +788,13 @@
 		(uuid "0554a547-8ada-4f8f-8d9e-451505f985da")
 	)
 	(junction
-		(at 135.89 134.62)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0d195fe0-17b2-4858-8c02-c30e926317b3")
-	)
-	(junction
-		(at 128.27 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0d2dc385-0064-4328-971d-0dc296a4be42")
-	)
-	(junction
 		(at 144.78 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1802f510-d151-4eec-b160-075487c365ab")
 	)
 	(junction
-		(at 59.69 92.71)
+		(at 43.18 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1b938464-04dc-47b3-9b2e-089e19696545")
@@ -848,12 +810,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3d41dced-f3ca-44d2-9383-e76f1adec46a")
-	)
-	(junction
-		(at 77.47 133.35)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "454f9a4d-e4c9-400d-b6d1-778efb328611")
 	)
 	(junction
 		(at 128.27 91.44)
@@ -874,28 +830,10 @@
 		(uuid "683508fb-791b-4e7f-a3f1-d740ea156d45")
 	)
 	(junction
-		(at 148.59 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "693504c4-5a7a-4191-9bb9-e37962c7fa17")
-	)
-	(junction
 		(at 135.89 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7111bb53-0f1e-427f-95e7-54aef7948dbe")
-	)
-	(junction
-		(at 128.27 134.62)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "76935c24-ae96-4bbf-898c-dffb9700d7f7")
-	)
-	(junction
-		(at 59.69 128.27)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "827ed411-9a7c-4597-bb56-d1c1f857a812")
 	)
 	(junction
 		(at 148.59 91.44)
@@ -904,22 +842,10 @@
 		(uuid "88624779-432d-4515-b80e-a8810160fd08")
 	)
 	(junction
-		(at 77.47 97.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "93ac1b9f-2d4b-476a-8cfd-c2a12da31668")
-	)
-	(junction
 		(at 132.08 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ae68fb3c-4e69-4eb1-8910-292889ce0f52")
-	)
-	(junction
-		(at 135.89 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "aea7e1ad-53f9-439e-8155-a47c5cbeeee3")
 	)
 	(junction
 		(at 111.76 91.44)
@@ -938,6 +864,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cfdc6f34-9252-4f73-a53f-2d28c8f1d12f")
+	)
+	(junction
+		(at 71.12 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d21736bb-06a9-48dd-95b9-b618251122f3")
 	)
 	(junction
 		(at 128.27 99.06)
@@ -967,16 +899,6 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 133.35) (xy 102.87 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a964481-f8a0-42ad-b0fa-9b16905a3a21")
-	)
-	(wire
-		(pts
 			(xy 73.66 50.8) (xy 78.74 50.8)
 		)
 		(stroke
@@ -984,6 +906,16 @@
 			(type default)
 		)
 		(uuid "187c6713-49f8-4e60-bbc2-9f3689561cd1")
+	)
+	(wire
+		(pts
+			(xy 68.58 97.79) (xy 71.12 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19d7da7b-dbf9-4696-95a4-589862712e04")
 	)
 	(wire
 		(pts
@@ -1047,16 +979,6 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 135.89) (xy 135.89 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d71ebd7-5be3-4206-a297-88c9611df027")
-	)
-	(wire
-		(pts
 			(xy 101.6 44.45) (xy 107.95 44.45)
 		)
 		(stroke
@@ -1097,26 +1019,6 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 127) (xy 111.76 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4474078a-f917-4cb9-8fa1-548b34b29ea4")
-	)
-	(wire
-		(pts
-			(xy 92.71 138.43) (xy 92.71 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44c7e93c-15a8-4218-ab1e-36479d08a1e2")
-	)
-	(wire
-		(pts
 			(xy 107.95 99.06) (xy 111.76 99.06)
 		)
 		(stroke
@@ -1147,36 +1049,6 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 128.27) (xy 105.41 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4bdbaa6e-ccca-4681-9ea9-f00030bf2d6a")
-	)
-	(wire
-		(pts
-			(xy 135.89 127) (xy 148.59 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4db8bfde-7145-455e-a8ae-1265adbd0d31")
-	)
-	(wire
-		(pts
-			(xy 52.07 128.27) (xy 59.69 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4faefbc2-48c0-4a70-8d7f-01264cdd89bc")
-	)
-	(wire
-		(pts
 			(xy 111.76 91.44) (xy 116.84 91.44)
 		)
 		(stroke
@@ -1184,36 +1056,6 @@
 			(type default)
 		)
 		(uuid "5977cb9e-794f-4858-ba49-f0b98cfc684e")
-	)
-	(wire
-		(pts
-			(xy 128.27 134.62) (xy 135.89 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ab8afcf-6469-4a09-a667-88ef6c684ac6")
-	)
-	(wire
-		(pts
-			(xy 102.87 130.81) (xy 107.95 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d41cf4a-0c55-45c0-a37d-02a1b40df000")
-	)
-	(wire
-		(pts
-			(xy 123.19 139.7) (xy 104.14 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6165172d-dce8-43f6-a332-3a70b825fbdb")
 	)
 	(wire
 		(pts
@@ -1237,7 +1079,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 92.71) (xy 59.69 92.71)
+			(xy 35.56 92.71) (xy 43.18 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1277,16 +1119,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 128.27) (xy 82.55 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "761783b6-9389-49d7-a21d-2b8873b43ce2")
-	)
-	(wire
-		(pts
 			(xy 48.26 45.72) (xy 55.88 45.72)
 		)
 		(stroke
@@ -1294,16 +1126,6 @@
 			(type default)
 		)
 		(uuid "775d87f5-806e-4330-a139-4337c44361ee")
-	)
-	(wire
-		(pts
-			(xy 107.95 134.62) (xy 111.76 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77952f04-7e77-4e42-81d6-597070650787")
 	)
 	(wire
 		(pts
@@ -1327,7 +1149,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 92.71) (xy 82.55 92.71)
+			(xy 43.18 92.71) (xy 82.55 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1344,26 +1166,6 @@
 			(type default)
 		)
 		(uuid "8aac6f9c-5852-44b5-bf5c-4f79f71de2cf")
-	)
-	(wire
-		(pts
-			(xy 124.46 127) (xy 128.27 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91b67382-7924-45f4-890a-ab97a42a25cf")
-	)
-	(wire
-		(pts
-			(xy 77.47 133.35) (xy 82.55 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "921f8f18-dafc-47db-96eb-50120bd1898f")
 	)
 	(wire
 		(pts
@@ -1387,36 +1189,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 130.81) (xy 107.95 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9887bdf5-ef17-47da-b085-7ed13085160d")
-	)
-	(wire
-		(pts
-			(xy 102.87 128.27) (xy 105.41 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9cdb2126-1344-47ae-8fdb-f5a267d3a3aa")
-	)
-	(wire
-		(pts
-			(xy 128.27 127) (xy 135.89 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a286adde-3733-4787-b47c-8b90a48f22ef")
-	)
-	(wire
-		(pts
 			(xy 120.65 44.45) (xy 124.46 44.45)
 		)
 		(stroke
@@ -1424,36 +1196,6 @@
 			(type default)
 		)
 		(uuid "a492051d-bff0-4ffe-86b8-b1b7999eb62f")
-	)
-	(wire
-		(pts
-			(xy 111.76 127) (xy 116.84 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab83eca1-4553-4b59-ad2d-f0f88339ac3d")
-	)
-	(wire
-		(pts
-			(xy 76.2 97.79) (xy 77.47 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac119c77-0d82-429f-8a30-f5e7e4c23b9b")
-	)
-	(wire
-		(pts
-			(xy 104.14 139.7) (xy 104.14 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae967b87-5387-46a9-924a-8a2633e68307")
 	)
 	(wire
 		(pts
@@ -1477,16 +1219,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 133.35) (xy 77.47 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb7fd17a-1da9-4948-8aa3-b9e00c0010d2")
-	)
-	(wire
-		(pts
 			(xy 135.89 91.44) (xy 148.59 91.44)
 		)
 		(stroke
@@ -1507,26 +1239,6 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 134.62) (xy 123.19 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cad7a8b3-10f9-403d-9ef7-5e39fdadf0b2")
-	)
-	(wire
-		(pts
-			(xy 123.19 134.62) (xy 123.19 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb7f3c66-22dc-41ee-bdcf-ad7876667314")
-	)
-	(wire
-		(pts
 			(xy 104.14 52.07) (xy 107.95 52.07)
 		)
 		(stroke
@@ -1534,16 +1246,6 @@
 			(type default)
 		)
 		(uuid "cc9ba2a7-1a78-4770-ab06-84021fcc14a6")
-	)
-	(wire
-		(pts
-			(xy 148.59 127) (xy 157.48 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cdf8dccb-182b-4f6c-9756-2ca10b824e94")
 	)
 	(wire
 		(pts
@@ -1597,7 +1299,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 97.79) (xy 82.55 97.79)
+			(xy 71.12 97.79) (xy 82.55 97.79)
 		)
 		(stroke
 			(width 0)
@@ -1624,6 +1326,16 @@
 			(type default)
 		)
 		(uuid "fa04825e-c84b-4843-9279-1824418f62b8")
+	)
+	(wire
+		(pts
+			(xy 57.15 97.79) (xy 60.96 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb003ae1-c7e0-427b-a914-c53df67d0c8e")
 	)
 	(wire
 		(pts
@@ -1659,29 +1371,7 @@
 	)
 	(global_label "VBAT"
 		(shape input)
-		(at 52.07 128.27 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e4b561ce-98a5-4409-916a-29d54a745e59")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 44.67 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "VBAT"
-		(shape input)
-		(at 52.07 92.71 180)
+		(at 35.56 92.71 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1691,7 +1381,7 @@
 		)
 		(uuid "ea6db25d-eb0c-4df4-800f-84ef56e79070")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 44.67 92.71 0)
+			(at 28.16 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1700,6 +1390,17 @@
 				(hide yes)
 			)
 		)
+	)
+	(hierarchical_label "5V_EN2"
+		(shape input)
+		(at 57.15 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4ecc4bc4-4e7e-4801-86b7-6c5e9cef01ee")
 	)
 	(hierarchical_label "5V_EN1"
 		(shape input)
@@ -1711,39 +1412,6 @@
 			(justify right)
 		)
 		(uuid "62e4acd8-fe4a-45e2-bef0-54d9a9766b71")
-	)
-	(hierarchical_label "5V_EN3"
-		(shape input)
-		(at 76.2 133.35 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6ad158eb-5f19-472c-ad1f-e409fad9c0f0")
-	)
-	(hierarchical_label "5V_EN2"
-		(shape input)
-		(at 76.2 97.79 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7ebb8a71-1f99-46ef-a18b-02fc4b8aa9a8")
-	)
-	(hierarchical_label "5V_OUT3"
-		(shape input)
-		(at 157.48 127 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a7d5d209-c454-4d10-a4d6-ecc9670c71a6")
 	)
 	(hierarchical_label "5V_OUT2"
 		(shape input)
@@ -1769,103 +1437,6 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 148.59 130.81 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "04322175-73f7-4495-94cd-5271b9b83ba6")
-		(property "Reference" "C18"
-			(at 152.4 129.5399 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C"
-			(at 152.4 132.0799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 149.5552 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 148.59 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 148.59 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 148.59 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 148.59 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 148.59 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "5f1347f9-c3c2-4880-9187-366216e60c6c")
-		)
-		(pin "1"
-			(uuid "bbd84f74-e355-469a-8211-02bb65451ed2")
-		)
-		(instances
-			(project "tardigrade_power_board"
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55/0a058b68-366c-40b2-bcf9-a47254e1217e"
-					(reference "C18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
 		(at 107.95 48.26 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -1883,7 +1454,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "220nF"
 			(at 111.76 49.5299 0)
 			(effects
 				(font
@@ -2087,7 +1658,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_US"
+		(property "Value" "10k"
 			(at 134.62 58.4199 0)
 			(effects
 				(font
@@ -2167,16 +1738,15 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 59.69 96.52 0)
+		(at 43.18 96.52 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0bf9dd73-dca2-4586-9a72-cd0e1c72d8ce")
 		(property "Reference" "C11"
-			(at 63.5 95.2499 0)
+			(at 35.56 97.282 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2184,8 +1754,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 63.5 97.7899 0)
+		(property "Value" "10uF"
+			(at 35.56 99.822 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2194,7 +1764,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 60.6552 100.33 0)
+			(at 44.1452 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2203,7 +1773,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 59.69 96.52 0)
+			(at 43.18 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2212,7 +1782,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 59.69 96.52 0)
+			(at 43.18 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2221,7 +1791,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 59.69 96.52 0)
+			(at 43.18 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2230,7 +1800,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 59.69 96.52 0)
+			(at 43.18 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2239,7 +1809,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 59.69 96.52 0)
+			(at 43.18 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2257,101 +1827,6 @@
 			(project "tardigrade_power_board"
 				(path "/274230e8-71d1-480c-bd8b-13069872cd55/0a058b68-366c-40b2-bcf9-a47254e1217e"
 					(reference "C11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:L")
-		(at 120.65 127 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1381dfcc-0f06-4f6a-8794-a6166bff2b57")
-		(property "Reference" "L3"
-			(at 120.65 121.92 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "L"
-			(at 120.65 124.46 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
-			(at 120.65 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 120.65 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Inductor"
-			(at 120.65 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 120.65 127 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 120.65 127 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 120.65 127 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "19d68163-deaf-42ec-b88c-f273afb15b45")
-		)
-		(pin "1"
-			(uuid "68539898-4909-4f91-acd9-767d3b50ef37")
-		)
-		(instances
-			(project "tardigrade_power_board"
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55/0a058b68-366c-40b2-bcf9-a47254e1217e"
-					(reference "L3")
 					(unit 1)
 				)
 			)
@@ -2376,7 +1851,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22uF"
 			(at 152.4 96.5199 0)
 			(effects
 				(font
@@ -2455,204 +1930,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 59.69 135.89 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2bd90a7f-4416-4982-9fea-3d93c1f0cf9a")
-		(property "Reference" "#PWR047"
-			(at 59.69 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 59.69 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 59.69 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 59.69 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 59.69 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c2c8f4a5-0610-4088-a270-1d0097be7aee")
-		)
-		(instances
-			(project "tardigrade_power_board"
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55/0a058b68-366c-40b2-bcf9-a47254e1217e"
-					(reference "#PWR047")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 148.59 134.62 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2d32587f-734e-47ea-a6bc-121eaf7f9acd")
-		(property "Reference" "#PWR051"
-			(at 148.59 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 148.59 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 148.59 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 148.59 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 148.59 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f8699737-fb91-4f1c-9965-53a6378b06cf")
-		)
-		(instances
-			(project "tardigrade_power_board"
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55/0a058b68-366c-40b2-bcf9-a47254e1217e"
-					(reference "#PWR051")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 77.47 140.97 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "332b223a-6e87-4f76-b0a3-2592a10f288a")
-		(property "Reference" "#PWR048"
-			(at 77.47 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 77.47 146.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 77.47 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 77.47 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "db7fdbca-0576-464f-8b86-c29b53fa19d7")
-		)
-		(instances
-			(project "tardigrade_power_board"
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55/0a058b68-366c-40b2-bcf9-a47254e1217e"
-					(reference "#PWR048")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 144.78 48.26 0)
 		(unit 1)
@@ -2671,7 +1948,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22uF"
 			(at 148.59 49.5299 0)
 			(effects
 				(font
@@ -2750,72 +2027,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 77.47 105.41 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4bb2edde-0374-423e-aa7e-1d74564aeab5")
-		(property "Reference" "#PWR043"
-			(at 77.47 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 77.47 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 77.47 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 77.47 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "af0a342c-086f-48fe-aa40-1bbfb3e6e8b7")
-		)
-		(instances
-			(project "tardigrade_power_board"
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55/0a058b68-366c-40b2-bcf9-a47254e1217e"
-					(reference "#PWR043")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_US")
 		(at 135.89 104.14 0)
 		(unit 1)
@@ -2834,7 +2045,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_US"
+		(property "Value" "10k"
 			(at 138.43 105.4099 0)
 			(effects
 				(font
@@ -2913,17 +2124,17 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 55.88 49.53 0)
+		(lib_id "Device:R_US")
+		(at 71.12 101.6 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "55b512ff-3fe3-4d79-9d42-8b69bdfef9cf")
-		(property "Reference" "C5"
-			(at 59.69 48.2599 0)
+		(uuid "541fe30f-d271-4542-9ea6-c02c2ed97243")
+		(property "Reference" "R10"
+			(at 73.66 100.3299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2931,8 +2142,104 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 59.69 50.7999 0)
+		(property "Value" "10k"
+			(at 73.66 102.8699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 72.136 101.854 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 71.12 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 71.12 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 71.12 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 71.12 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 71.12 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "d19b1bc9-0fa5-4871-8997-b42187c9b2eb")
+		)
+		(pin "1"
+			(uuid "27e4d275-aa62-493d-a876-12ce7f70248f")
+		)
+		(instances
+			(project "tardigrade_power_board"
+				(path "/274230e8-71d1-480c-bd8b-13069872cd55/0a058b68-366c-40b2-bcf9-a47254e1217e"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 55.88 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "55b512ff-3fe3-4d79-9d42-8b69bdfef9cf")
+		(property "Reference" "C5"
+			(at 44.958 51.054 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 44.958 53.594 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3028,7 +2335,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_US"
+		(property "Value" "56.2k"
 			(at 138.43 96.5199 0)
 			(effects
 				(font
@@ -3114,10 +2421,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6cfe9f43-6b5d-4513-b28b-619df5df0b06")
 		(property "Reference" "C8"
-			(at 128.27 46.9899 0)
+			(at 122.682 54.356 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3125,8 +2431,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 128.27 49.5299 0)
+		(property "Value" "47pF"
+			(at 122.682 56.896 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3270,200 +2576,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 128.27 130.81 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6e24a8a3-8d42-41b7-ab2e-a34190515b3b")
-		(property "Reference" "C17"
-			(at 132.08 129.5399 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C"
-			(at 132.08 132.0799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 129.2352 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 128.27 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 128.27 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 128.27 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 128.27 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 128.27 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "d0204850-fa81-48d3-8d15-72a0e46f505c")
-		)
-		(pin "1"
-			(uuid "236361b4-1452-4f80-a4f5-23e3b583c5b9")
-		)
-		(instances
-			(project "tardigrade_power_board"
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55/0a058b68-366c-40b2-bcf9-a47254e1217e"
-					(reference "C17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_US")
-		(at 77.47 101.6 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7aa1c3bb-d8eb-4f77-87c0-dd4410b6361c")
-		(property "Reference" "R16"
-			(at 80.01 100.3299 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 80.01 102.8699 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 78.486 101.854 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 77.47 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 77.47 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 77.47 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 77.47 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 77.47 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "0b351df6-27dd-48be-8005-a6bc629b1a46")
-		)
-		(pin "1"
-			(uuid "27c54a20-c50a-4041-a3ee-a48514090325")
-		)
-		(instances
-			(project "tardigrade_power_board"
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55/0a058b68-366c-40b2-bcf9-a47254e1217e"
-					(reference "R16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Regulator_Switching:AP62300TWU")
 		(at 88.9 48.26 0)
 		(unit 1)
@@ -3571,103 +2683,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_US")
-		(at 77.47 137.16 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "87af0382-79a7-4c11-ae76-480220a0280d")
-		(property "Reference" "R19"
-			(at 80.01 135.8899 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 80.01 138.4299 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 78.486 137.414 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 77.47 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 77.47 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 77.47 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 77.47 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 77.47 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "604c9d2d-0351-4a10-983a-bd0ca809f050")
-		)
-		(pin "1"
-			(uuid "7362eaac-be89-492f-ba0b-96abb8e666d9")
-		)
-		(instances
-			(project "tardigrade_power_board"
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55/0a058b68-366c-40b2-bcf9-a47254e1217e"
-					(reference "R19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:L")
 		(at 116.84 44.45 90)
 		(unit 1)
@@ -3685,7 +2700,7 @@
 				)
 			)
 		)
-		(property "Value" "L"
+		(property "Value" "3.3 uH"
 			(at 116.84 41.91 90)
 			(effects
 				(font
@@ -3693,7 +2708,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+		(property "Footprint" "Inductor_SMD:L_Taiyo-Yuden_NR-50xx_HandSoldering"
 			(at 116.84 44.45 0)
 			(effects
 				(font
@@ -3847,7 +2862,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "220nF"
 			(at 115.57 96.5199 0)
 			(effects
 				(font
@@ -4023,35 +3038,17 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 111.76 130.81 180)
+		(lib_id "power:GND")
+		(at 71.12 105.41 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "98a9f826-6676-4bb5-bdfb-afeadbb2be19")
-		(property "Reference" "C16"
-			(at 115.57 129.5399 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "C"
-			(at 115.57 132.0799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 110.7948 127 0)
+		(uuid "9a4067dd-1a51-4e12-ae68-bd917077eafc")
+		(property "Reference" "#PWR08"
+			(at 71.12 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4059,8 +3056,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 111.76 130.81 0)
+		(property "Value" "GND"
+			(at 71.12 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4068,8 +3065,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 111.76 130.81 0)
+		(property "Footprint" ""
+			(at 71.12 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4077,8 +3074,8 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Device" ""
-			(at 111.76 130.81 0)
+		(property "Datasheet" ""
+			(at 71.12 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4086,17 +3083,8 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Pins" ""
-			(at 111.76 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 111.76 130.81 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 71.12 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4105,15 +3093,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "49bc8d98-2281-4b01-87ff-92ea65683783")
-		)
-		(pin "2"
-			(uuid "a7020bb1-81fc-4f20-a671-52184dec8bc4")
+			(uuid "8c9d5427-f103-49d0-a2a7-7afc39257a7d")
 		)
 		(instances
 			(project "tardigrade_power_board"
 				(path "/274230e8-71d1-480c-bd8b-13069872cd55/0a058b68-366c-40b2-bcf9-a47254e1217e"
-					(reference "C16")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -4186,276 +3171,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 92.71 143.51 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9ffc6942-b883-4e92-91fa-9991c9d9fd9a")
-		(property "Reference" "#PWR049"
-			(at 92.71 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 92.71 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 92.71 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 92.71 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 92.71 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2579e872-d9f6-4210-8630-b3a36549cf30")
-		)
-		(instances
-			(project "tardigrade_power_board"
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55/0a058b68-366c-40b2-bcf9-a47254e1217e"
-					(reference "#PWR049")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 59.69 132.08 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a12b2e04-8f39-40a0-8d3c-c463ecbdd20b")
-		(property "Reference" "C15"
-			(at 63.5 130.8099 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C"
-			(at 63.5 133.3499 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 60.6552 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 59.69 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 59.69 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 59.69 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 59.69 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 59.69 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "e7951578-42c8-4b48-92af-683af2c0a065")
-		)
-		(pin "1"
-			(uuid "48a66280-6b9b-4b57-b0f7-b4612e443ac1")
-		)
-		(instances
-			(project "tardigrade_power_board"
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55/0a058b68-366c-40b2-bcf9-a47254e1217e"
-					(reference "C15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Regulator_Switching:AP62300TWU")
-		(at 92.71 130.81 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a6c5bcf5-6f78-4e64-ae29-072e82f8d350")
-		(property "Reference" "U5"
-			(at 92.71 120.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AP62300TWU"
-			(at 92.71 123.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:TSOT-23-6"
-			(at 92.71 153.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP62300_AP62301_AP62300T.pdf"
-			(at 92.71 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "3A, 750kHz Buck DC/DC Converter, PFM for light load efficiency, 4.2V-18V input voltage, 0.8V-7V adjustable output voltage, TSOT-23-6"
-			(at 92.71 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 92.71 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 92.71 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 92.71 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "83ad86f2-943f-41ca-a550-9efc22ab2eba")
-		)
-		(pin "5"
-			(uuid "81ed5857-c2cf-4c28-8262-3771d17a2712")
-		)
-		(pin "1"
-			(uuid "9ec68dc5-df9a-4ed8-9053-d0669b6392d1")
-		)
-		(pin "4"
-			(uuid "dd15580d-6cc8-4b6c-8961-905a1d969035")
-		)
-		(pin "2"
-			(uuid "4b5a9554-8764-4bf0-b240-1088c46396c4")
-		)
-		(pin "6"
-			(uuid "453772b0-0576-4736-b53b-1472b3e8b68f")
-		)
-		(instances
-			(project "tardigrade_power_board"
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55/0a058b68-366c-40b2-bcf9-a47254e1217e"
-					(reference "U5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_US")
 		(at 132.08 48.26 0)
 		(unit 1)
@@ -4474,7 +3189,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_US"
+		(property "Value" "56.2k"
 			(at 134.62 49.5299 0)
 			(effects
 				(font
@@ -4570,7 +3285,7 @@
 				)
 			)
 		)
-		(property "Value" "L"
+		(property "Value" "3.3 uH"
 			(at 120.65 88.9 90)
 			(effects
 				(font
@@ -4578,7 +3293,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+		(property "Footprint" "Inductor_SMD:L_Taiyo-Yuden_NR-50xx_HandSoldering"
 			(at 120.65 91.44 0)
 			(effects
 				(font
@@ -4714,6 +3429,100 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_US")
+		(at 64.77 97.79 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bbb487ed-d19e-40af-9e4c-9eae8c32a3cd")
+		(property "Reference" "R9"
+			(at 64.008 100.076 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 64.008 102.616 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 65.024 96.774 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 64.77 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 64.77 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 64.77 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 64.77 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 64.77 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "ace33a2a-5edc-489d-9469-19afc80c468a")
+		)
+		(pin "1"
+			(uuid "eec5dfca-e843-4633-bbf7-2c7e7207324c")
+		)
+		(instances
+			(project "tardigrade_power_board"
+				(path "/274230e8-71d1-480c-bd8b-13069872cd55/0a058b68-366c-40b2-bcf9-a47254e1217e"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 128.27 95.25 0)
 		(unit 1)
@@ -4721,10 +3530,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c1445d06-643c-4d8f-bfc2-8e06490fabe5")
 		(property "Reference" "C13"
-			(at 132.08 93.9799 0)
+			(at 126.238 101.346 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4732,8 +3540,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 132.08 96.5199 0)
+		(property "Value" "47pF"
+			(at 126.238 103.886 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4878,72 +3686,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 135.89 143.51 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d06b6642-dbcc-47ee-bb37-7a5bd1a66eaa")
-		(property "Reference" "#PWR050"
-			(at 135.89 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 135.89 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 135.89 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 135.89 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 135.89 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "958a58b3-4d4a-4322-be8a-8a2173edefbd")
-		)
-		(instances
-			(project "tardigrade_power_board"
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55/0a058b68-366c-40b2-bcf9-a47254e1217e"
-					(reference "#PWR050")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 144.78 52.07 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5010,7 +3752,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 59.69 100.33 0)
+		(at 43.18 100.33 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5019,7 +3761,7 @@
 		(fields_autoplaced yes)
 		(uuid "dab238ec-e4b2-41ad-8b58-2f1c32a29da7")
 		(property "Reference" "#PWR025"
-			(at 59.69 106.68 0)
+			(at 43.18 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5028,7 +3770,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 59.69 105.41 0)
+			(at 43.18 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5036,7 +3778,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 100.33 0)
+			(at 43.18 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5045,7 +3787,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 100.33 0)
+			(at 43.18 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5054,7 +3796,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 59.69 100.33 0)
+			(at 43.18 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5141,103 +3883,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_US")
-		(at 135.89 130.81 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e4c99639-116d-4c3f-a922-e909b9113193")
-		(property "Reference" "R20"
-			(at 138.43 129.5399 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R_US"
-			(at 138.43 132.0799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 136.906 131.064 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 135.89 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 135.89 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 135.89 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 135.89 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 135.89 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "8f51913b-f39c-4d22-8056-c6e971783ba9")
-		)
-		(pin "1"
-			(uuid "b369beda-8d85-4ccf-8212-9684cc05ace6")
-		)
-		(instances
-			(project "tardigrade_power_board"
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55/0a058b68-366c-40b2-bcf9-a47254e1217e"
-					(reference "R20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 88.9 60.96 0)
 		(unit 1)
@@ -5298,103 +3943,6 @@
 			(project ""
 				(path "/274230e8-71d1-480c-bd8b-13069872cd55/0a058b68-366c-40b2-bcf9-a47254e1217e"
 					(reference "#PWR034")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_US")
-		(at 135.89 139.7 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e9840a97-7105-48f0-9428-69c81584838d")
-		(property "Reference" "R21"
-			(at 138.43 138.4299 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R_US"
-			(at 138.43 140.9699 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 136.906 139.954 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 135.89 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 135.89 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 135.89 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 135.89 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 135.89 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "586c968e-dd83-451f-8b0c-5a4579c4e1b1")
-		)
-		(pin "1"
-			(uuid "d08448bf-7eb7-4d31-8509-a3f6c1a270a4")
-		)
-		(instances
-			(project "tardigrade_power_board"
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55/0a058b68-366c-40b2-bcf9-a47254e1217e"
-					(reference "R21")
 					(unit 1)
 				)
 			)

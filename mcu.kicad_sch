@@ -1834,7 +1834,7 @@
 		)
 		(uuid "042334df-e01d-49b0-afc7-c89b2e1d9395")
 	)
-	(hierarchical_label "RX_IN"
+	(hierarchical_label "RX"
 		(shape input)
 		(at 144.78 106.68 0)
 		(effects
@@ -1867,17 +1867,6 @@
 		)
 		(uuid "110f21c9-9302-4a32-ba13-b025e4f75016")
 	)
-	(hierarchical_label "EN4"
-		(shape input)
-		(at 146.05 96.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "36a4fce8-598e-446c-b800-93d0135ebc37")
-	)
 	(hierarchical_label "EN2"
 		(shape input)
 		(at 146.05 91.44 0)
@@ -1889,7 +1878,7 @@
 		)
 		(uuid "4f351ff3-28c5-4cf5-88ee-ff6ab0df4858")
 	)
-	(hierarchical_label "TX_OUT"
+	(hierarchical_label "TX"
 		(shape input)
 		(at 144.78 109.22 0)
 		(effects
@@ -1899,6 +1888,17 @@
 			(justify left)
 		)
 		(uuid "5079fee6-d6a6-4406-99b1-84bc0d354093")
+	)
+	(hierarchical_label "RX_TX"
+		(shape input)
+		(at 146.05 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6b395060-0db6-45d9-b770-9646e8dcb773")
 	)
 	(hierarchical_label "EN5"
 		(shape input)
