@@ -2321,7 +2321,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Linear:LM1085-12"
+		(symbol "Regulator_Linear:LM1085-ADJ"
 			(pin_names
 				(offset 0.254)
 			)
@@ -2336,7 +2336,7 @@
 					)
 				)
 			)
-			(property "Value" "LM1085-12"
+			(property "Value" "LM1085-ADJ"
 				(at 0 3.175 0)
 				(effects
 					(font
@@ -2364,7 +2364,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "3A 18V Linear Regulator, Fixed Output 12.0V, TO-220/TO-263"
+			(property "Description" "3A 29V Adjustable Linear Regulator, TO-220 / TO-263 (D2-PAK)"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2373,7 +2373,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "Voltage Regulator 5A Positive"
+			(property "ki_keywords" "Adjustable Voltage Regulator 5A Positive"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2391,7 +2391,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "LM1085-12_0_1"
+			(symbol "LM1085-ADJ_0_1"
 				(rectangle
 					(start -5.08 1.905)
 					(end 5.08 -5.08)
@@ -2404,7 +2404,7 @@
 					)
 				)
 			)
-			(symbol "LM1085-12_1_1"
+			(symbol "LM1085-ADJ_1_1"
 				(pin power_in line
 					(at -7.62 0 0)
 					(length 2.54)
@@ -2423,10 +2423,10 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin input line
 					(at 0 -7.62 90)
 					(length 2.54)
-					(name "GND"
+					(name "ADJ"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3467,7 +3467,7 @@
 		(uuid "2c467b80-6198-487d-be42-a34b775824fc")
 	)
 	(junction
-		(at 262.89 86.36)
+		(at 273.05 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2e432be9-41f2-47f4-a1f0-fb11da934c59")
@@ -3489,6 +3489,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5872950f-bd61-4d05-a3e2-4cf177e77506")
+	)
+	(junction
+		(at 260.35 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "62dbc864-16be-4d5f-81fc-5f84d6718f3b")
 	)
 	(junction
 		(at 205.74 29.21)
@@ -3545,6 +3551,12 @@
 		(uuid "dab7564c-eb63-4b91-9f4e-d7aab7c6b76c")
 	)
 	(junction
+		(at 260.35 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e4b25622-8f2f-4dd6-ae9f-36ab9c3dc767")
+	)
+	(junction
 		(at 29.21 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3575,6 +3587,16 @@
 			(type default)
 		)
 		(uuid "07e3957c-1eb1-41c3-a3b5-cf91a6110d65")
+	)
+	(wire
+		(pts
+			(xy 245.11 93.98) (xy 245.11 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c3fac0f-926e-4457-9941-f916db90ebef")
 	)
 	(wire
 		(pts
@@ -3718,6 +3740,16 @@
 	)
 	(wire
 		(pts
+			(xy 260.35 97.79) (xy 260.35 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f1303d3-3274-4a5a-97bc-a934d167e254")
+	)
+	(wire
+		(pts
 			(xy 205.74 36.83) (xy 203.2 36.83)
 		)
 		(stroke
@@ -3805,6 +3837,16 @@
 			(type default)
 		)
 		(uuid "43ae8169-b2eb-486f-a4da-f1d49aa0d6f7")
+	)
+	(wire
+		(pts
+			(xy 260.35 86.36) (xy 273.05 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "449a0665-678d-464d-8146-bf6ebb42b566")
 	)
 	(wire
 		(pts
@@ -3918,7 +3960,7 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 83.82) (xy 262.89 86.36)
+			(xy 273.05 83.82) (xy 273.05 86.36)
 		)
 		(stroke
 			(width 0)
@@ -4038,6 +4080,16 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 123.19) (xy 137.16 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75d62575-1425-47ca-b582-db77e5e581c8")
+	)
+	(wire
+		(pts
 			(xy 205.74 21.59) (xy 205.74 29.21)
 		)
 		(stroke
@@ -4148,6 +4200,16 @@
 	)
 	(wire
 		(pts
+			(xy 245.11 96.52) (xy 260.35 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0fcc21b-1236-495a-9d49-de3cf71f78e4")
+	)
+	(wire
+		(pts
 			(xy 44.45 45.72) (xy 55.88 45.72)
 		)
 		(stroke
@@ -4155,6 +4217,16 @@
 			(type default)
 		)
 		(uuid "a16b9e5d-dbc5-441e-a23d-c9523507844b")
+	)
+	(wire
+		(pts
+			(xy 260.35 96.52) (xy 260.35 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1e8c18c-9adb-4e5c-a6e9-d437204d3d9f")
 	)
 	(wire
 		(pts
@@ -4448,16 +4520,6 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 86.36) (xy 262.89 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6056e68-1cc7-41c2-967d-05894a0898e4")
-	)
-	(wire
-		(pts
 			(xy 238.76 31.75) (xy 241.3 31.75)
 		)
 		(stroke
@@ -4475,6 +4537,16 @@
 			(type default)
 		)
 		(uuid "ebbd5cc5-411e-4f96-96a4-b0d09be95ab1")
+	)
+	(wire
+		(pts
+			(xy 252.73 86.36) (xy 260.35 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f504cb6a-2507-4dee-840e-55d53c7cef18")
 	)
 	(wire
 		(pts
@@ -4545,6 +4617,16 @@
 			(justify right bottom)
 		)
 		(uuid "201c3628-3885-4dc1-8d35-9e2a1817e401")
+	)
+	(label "12V_EN"
+		(at 137.16 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "22b7e16d-2466-4a96-a77e-0172741c96d7")
 	)
 	(label "RX_TX"
 		(at 104.14 102.87 180)
@@ -5959,6 +6041,78 @@
 		)
 	)
 	(symbol
+		(lib_id "Regulator_Linear:LM1085-ADJ")
+		(at 245.11 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "747c792d-4d74-43b9-a5cf-e5458670c9c0")
+		(property "Reference" "U5"
+			(at 245.11 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LM1085-ADJ"
+			(at 245.11 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-263-3_TabPin2"
+			(at 245.11 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm1085.pdf"
+			(at 245.11 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "3A 29V Adjustable Linear Regulator, TO-220 / TO-263 (D2-PAK)"
+			(at 245.11 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "87515ce9-9494-4685-8d3c-6c1384b284ae")
+		)
+		(pin "1"
+			(uuid "247b8950-ccec-44cd-ac9b-72563342687e")
+		)
+		(pin "3"
+			(uuid "b2fffc43-c0cb-4b96-9108-46bfaf3d5b14")
+		)
+		(instances
+			(project ""
+				(path "/274230e8-71d1-480c-bd8b-13069872cd55"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_02x03_Counter_Clockwise")
 		(at 147.32 36.83 0)
 		(unit 1)
@@ -6288,7 +6442,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 245.11 93.98 0)
+		(at 260.35 105.41 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6297,7 +6451,7 @@
 		(fields_autoplaced yes)
 		(uuid "8f16c858-4bc0-4371-853f-a98bca7bf842")
 		(property "Reference" "#PWR018"
-			(at 245.11 100.33 0)
+			(at 260.35 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6306,7 +6460,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 245.11 99.06 0)
+			(at 260.35 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6314,7 +6468,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 245.11 93.98 0)
+			(at 260.35 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6323,7 +6477,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 245.11 93.98 0)
+			(at 260.35 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6332,7 +6486,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 245.11 93.98 0)
+			(at 260.35 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6420,7 +6574,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 262.89 90.17 0)
+		(at 273.05 90.17 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6429,7 +6583,7 @@
 		(fields_autoplaced yes)
 		(uuid "92748669-5d15-4091-acc9-c3c86713afe6")
 		(property "Reference" "C10"
-			(at 266.7 88.8999 0)
+			(at 276.86 88.8999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6438,7 +6592,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 266.7 91.4399 0)
+			(at 276.86 91.4399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6447,7 +6601,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 263.8552 93.98 0)
+			(at 274.0152 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6456,7 +6610,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 262.89 90.17 0)
+			(at 273.05 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6465,7 +6619,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 262.89 90.17 0)
+			(at 273.05 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7472,7 +7626,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 262.89 83.82 0)
+		(at 273.05 83.82 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7481,7 +7635,7 @@
 		(fields_autoplaced yes)
 		(uuid "cdb9425c-ec07-44fb-b2a6-bd91b7af2048")
 		(property "Reference" "#PWR024"
-			(at 262.89 87.63 0)
+			(at 273.05 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7490,7 +7644,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 262.89 78.74 0)
+			(at 273.05 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7498,7 +7652,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 262.89 83.82 0)
+			(at 273.05 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7507,7 +7661,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 262.89 83.82 0)
+			(at 273.05 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7516,7 +7670,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 262.89 83.82 0)
+			(at 273.05 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7531,6 +7685,103 @@
 			(project ""
 				(path "/274230e8-71d1-480c-bd8b-13069872cd55"
 					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 260.35 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d38ba5bf-f3d9-435e-9a96-c5bd4055189a")
+		(property "Reference" "R16"
+			(at 262.89 88.8999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "9k"
+			(at 262.89 91.4399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 261.366 90.424 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 260.35 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 260.35 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 260.35 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 260.35 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 260.35 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7cb6f701-1811-4873-adcb-b72896ecf63c")
+		)
+		(pin "2"
+			(uuid "4666cc1b-bd6e-4ad8-aa7b-c69c6fd0c3a0")
+		)
+		(instances
+			(project "tardigrade_power_board"
+				(path "/274230e8-71d1-480c-bd8b-13069872cd55"
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -7626,6 +7877,103 @@
 			(project ""
 				(path "/274230e8-71d1-480c-bd8b-13069872cd55"
 					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 260.35 101.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "df40855c-010a-4510-9fae-72bb6cc7566c")
+		(property "Reference" "R19"
+			(at 262.89 100.3299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 262.89 102.8699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 261.366 101.854 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 260.35 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 260.35 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 260.35 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 260.35 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 260.35 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "921a0e71-9975-4166-9416-6eeaac781206")
+		)
+		(pin "2"
+			(uuid "469dd73a-95e6-486e-940f-db601ddd7f24")
+		)
+		(instances
+			(project "tardigrade_power_board"
+				(path "/274230e8-71d1-480c-bd8b-13069872cd55"
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -7759,105 +8107,6 @@
 			(project "tardigrade_power_board"
 				(path "/274230e8-71d1-480c-bd8b-13069872cd55"
 					(reference "#PWR042")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Regulator_Linear:LM1085-12")
-		(at 245.11 86.36 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f0199b15-2a18-4518-80c7-377205e2e752")
-		(property "Reference" "U1"
-			(at 245.11 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LM1085-12"
-			(at 245.11 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:TO-263-3_TabPin2"
-			(at 245.11 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm1085.pdf"
-			(at 245.11 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "3A 18V Linear Regulator, Fixed Output 12.0V, TO-220/TO-263"
-			(at 245.11 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 245.11 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 245.11 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 245.11 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "ba09dfd0-6ea2-4f3b-b700-e934330690c3")
-		)
-		(pin "1"
-			(uuid "2a1a40ed-d203-4622-800a-48b5d9e62bb9")
-		)
-		(pin "2"
-			(uuid "81119f87-d481-40ac-984b-13c1fca47ff4")
-		)
-		(instances
-			(project ""
-				(path "/274230e8-71d1-480c-bd8b-13069872cd55"
-					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -8029,7 +8278,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 262.89 93.98 0)
+		(at 273.05 93.98 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8038,7 +8287,7 @@
 		(fields_autoplaced yes)
 		(uuid "f9fcc3e2-554d-401b-9d7c-40ac996dc87a")
 		(property "Reference" "#PWR040"
-			(at 262.89 100.33 0)
+			(at 273.05 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8047,7 +8296,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 262.89 99.06 0)
+			(at 273.05 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8055,7 +8304,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 262.89 93.98 0)
+			(at 273.05 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8064,7 +8313,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 262.89 93.98 0)
+			(at 273.05 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8073,7 +8322,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 262.89 93.98 0)
+			(at 273.05 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8157,9 +8406,9 @@
 				(justify right)
 			)
 		)
-		(pin "5V_EN3" input
+		(pin "5V_EN2" input
 			(at 154.94 127 180)
-			(uuid "295596c7-d076-452c-b516-924117bb3440")
+			(uuid "cba7b2fe-c91e-45fb-8e6c-69a32ac88bdb")
 			(effects
 				(font
 					(size 1.27 1.27)
